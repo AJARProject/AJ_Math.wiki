@@ -1,9 +1,9 @@
-Welcome to the AJ_Math wiki!
+## Welcome to the AJ_Math wiki!
 
 
-* :us: This wiki includes documentation for the **AJ_Math** component in English and French.
+* :us: The component **AJ_Math** covers mathematical and trigonometric functions.
 
 <br>
 
-* :fr: Ce wiki inclut la documentation du composant **AJ_Math** en langue anglaise et en français.
+* :fr: Le composant **AJ_Math** a pour thème les fonctions mathématiques et trigonométriques .
 
