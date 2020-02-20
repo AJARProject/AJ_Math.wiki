@@ -5,5 +5,5 @@ Welcome to the AJ_Math wiki!
 
 <br>
 
-* :fr: Ce wiki inclut la documentation du composant ** AJ_Math** en langue anglaise et en français.
+* :fr: Ce wiki inclut la documentation du composant **AJ_Math** en langue anglaise et en français.
 
