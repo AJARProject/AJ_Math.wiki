@@ -1,1 +1,1 @@
-AJ_Math 1.0 - Thursday, 20 February 2020
+AJ_Math 1.2.0 - Wednesday, 05 March 2020
